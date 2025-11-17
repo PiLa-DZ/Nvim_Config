@@ -1,0 +1,43 @@
+return {
+	-- Color Scheme
+	{
+		"rebelot/kanagawa.nvim",
+		config = function()
+			vim.cmd.colorscheme("kanagawa-wave")
+		end,
+	},
+	-- Tree Sitter
+	{
+		"nvim-treesitter/nvim-treesitter",
+		config = function()
+			require("nvim-treesitter.configs").setup({ auto_install = true, highlight = { enable = true } })
+		end,
+	},
+	-- Status Line
+	{ "nvim-lualine/lualine.nvim", opts = {}, dependencies = { "nvim-tree/nvim-web-devicons" } },
+	-- Notifycations
+	{
+		"folke/noice.nvim",
+		event = "VeryLazy",
+		dependencies = { "MunifTanjim/nui.nvim", "rcarriga/nvim-notify" },
+		opts = {},
+	},
+	-- Key Manager
+	{
+		"folke/which-key.nvim",
+		event = "VeryLazy",
+		dependencies = { "nvim-tree/nvim-web-devicons", "echasnovski/mini.icons" },
+	},
+	-- Auto Close Bracits
+	{
+		"windwp/nvim-autopairs",
+		event = "InsertEnter",
+		opts = {},
+	},
+	-- Undo Tree
+	{
+		"jiaoshijie/undotree",
+		opts = {},
+		keys = { { "<leader>u", "<cmd>lua require('undotree').toggle()<cr>" } },
+	},
+}
