@@ -40,6 +40,7 @@ return {
 	-- Auto Completion --------------------------------------------------------------------------------
 	{
 		"saghen/blink.cmp",
+		version = "1.*", -- Use a stable version tag
 		dependencies = { "rafamadriz/friendly-snippets" },
 		opts = {
 			keymap = { preset = "super-tab" },
@@ -97,20 +98,20 @@ return {
 				})
 			end,
 		},
-		{ -- optional blink completion source for require statements and module annotations
-			"saghen/blink.cmp",
-			opts = {
-				sources = {
-					default = { "lazydev", "lsp", "path", "snippets", "buffer" },
-					providers = {
-						lazydev = {
-							name = "LazyDev",
-							module = "lazydev.integrations.blink",
-							score_offset = 100,
-						},
-					},
-				},
-			},
-		},
+		-- { -- optional blink completion source for require statements and module annotations
+		-- 	"saghen/blink.cmp",
+		-- 	opts = {
+		-- 		sources = {
+		-- 			default = { "lazydev", "lsp", "path", "snippets", "buffer" },
+		-- 			providers = {
+		-- 				lazydev = {
+		-- 					name = "LazyDev",
+		-- 					module = "lazydev.integrations.blink",
+		-- 					score_offset = 100,
+		-- 				},
+		-- 			},
+		-- 		},
+		-- 	},
+		-- },
 	},
 }
