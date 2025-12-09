@@ -36,6 +36,9 @@ return {
 		"folke/which-key.nvim",
 		event = "VeryLazy",
 		dependencies = { "nvim-tree/nvim-web-devicons", "echasnovski/mini.icons" },
+		opts = {
+			delay = 500, -- Sets the delay to 500 milliseconds (0.5 seconds)
+		},
 	},
 	-- Auto Close Bracits
 	{
