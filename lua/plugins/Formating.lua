@@ -4,7 +4,10 @@ return {
 		"jay-babu/mason-null-ls.nvim",
 		dependencies = { "williamboman/mason.nvim", "nvimtools/none-ls.nvim" },
 		config = function()
-			require("mason-null-ls").setup({ ensure_installed = { "stylua", "prettier" } })
+			require("mason-null-ls").setup({ ensure_installed = { 
+                -- "stylua", 
+                "prettier" 
+            } })
 		end,
 	},
 	{
@@ -12,7 +15,7 @@ return {
 		config = function()
 			require("conform").setup({
 				formatters_by_ft = {
-					lua = { "stylua" },
+					-- lua = { "stylua" },
 					javascript = { "prettier" },
 				},
 			})

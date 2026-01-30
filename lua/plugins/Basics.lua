@@ -4,14 +4,32 @@ return {
 		"rebelot/kanagawa.nvim",
 		config = function()
 			vim.cmd.colorscheme("kanagawa-wave")
+			-- vim.cmd.colorscheme("kanagawa-lotus")
 		end,
 	},
 	-- Tree Sitter
 	{
-		"nvim-treesitter/nvim-treesitter",
-		config = function()
-			require("nvim-treesitter.configs").setup({ auto_install = true, highlight = { enable = true } })
-		end,
+    "nvim-treesitter/nvim-treesitter",
+    lazy = false,
+    build = ":TSUpdate",
+    config = function()
+        local treesitter = require("nvim-treesitter")
+        treesitter.setup({
+                  ensure_installed = { "lua", "vim", "vimdoc", "query", "python", "c", "cpp", "markdown", "markdown_inline", "csv", "json" },
+                  auto_install = true,
+                  highlight = { enable = true },
+                  indent = { enable = true },
+        })
+      end,
+		-- "nvim-treesitter/nvim-treesitter",
+		-- config = function()
+			-- require("nvim-treesitter.configs").setup({ auto_install = true, highlight = { enable = true } })
+		-- end,
+        -- opts = {
+            -- auto_install = true,
+            -- highlight = {enable = true}
+        -- }
+
 	},
 	-- Status Line
 	{

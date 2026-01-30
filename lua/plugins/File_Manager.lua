@@ -10,9 +10,9 @@ return {
 			auto_expand_width = false,
 		},
 	},
-	vim.api.nvim_create_autocmd("VimEnter", {
-		callback = function()
-			vim.cmd("Neotree")
-		end,
-	}),
+	-- vim.api.nvim_create_autocmd("VimEnter", {
+		-- callback = function()
+			-- vim.cmd("Neotree")
+		-- end,
+	-- }),
 }
